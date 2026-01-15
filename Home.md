@@ -5,7 +5,7 @@ This wiki documents the system architecture, methodological constraints, and gov
 The authoritative documentation is located here:
 
 ➡️ **Spiritual Technology – System Architecture & Governance**  
-https://github.com/HealerRiz/spiritual-technology/wiki/Spiritual-Technology---System-Architecture-&-Governance
+https://github.com/HealerRiz/spiritual-technology/wiki
 
 This wiki does not publish research papers and does not duplicate website content.
 
